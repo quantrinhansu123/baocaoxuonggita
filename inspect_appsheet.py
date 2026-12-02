@@ -1,7 +1,7 @@
 import json
 import urllib.request
 
-url = 'https://api.appsheet.com/api/v2/apps/fb394ab7-2164-4da6-a15e-9e06fefaccb0/tables/Input/Action'
+url = 'https://api.appsheet.com/api/v2/apps/b0b302cb-1952-490c-8d28-6b15ca0a65ae/tables/Input/Action'
 req = urllib.request.Request(
     url,
     data=json.dumps({
@@ -11,7 +11,7 @@ req = urllib.request.Request(
     }).encode('utf-8'),
     method='POST',
     headers={
-        'ApplicationAccessKey': 'V2-wpK1r-oW88b-9sL5Z-DMxbg-zUWg1-FX50y-91Plm-sPMOc',
+        'ApplicationAccessKey': 'V2-AXIL9-AzuTE-J9ad3-LtK9w-ETHCB-y34mf-7WNv3-8ZZiw',
         'Content-Type': 'application/json'
     }
 )
